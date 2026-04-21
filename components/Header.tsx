@@ -10,6 +10,7 @@ export default function Header() {
 
   const menuItems = [
     { href: '/', label: 'Ana Sayfa' },
+    { href: '/oyun', label: 'Mini Oyun' },
     { href: '/hakkimizda', label: 'Hakkımızda' },
     { href: '/hizmetler', label: 'Hizmetler' },
     { href: '/urunler', label: 'Ürünler' },
